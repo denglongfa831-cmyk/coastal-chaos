@@ -1,0 +1,26 @@
+{
+  "name": "coastal-chaos",
+  "version": "1.0.0",
+  "description": "COASTAL CHAOS · 滨海浩劫 | 原创 WebGL 2 滨海灾害沙盒",
+  "scripts": {
+    "test": "node verify.mjs && node controls.mjs && node soak.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "capture": "node test.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.19.2",
+    "@fontsource/barlow-condensed": "^6.0.0",
+    "@fontsource/rajdhani": "^6.0.0",
+    "lucide": "^1.96.0",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "vite": "^7.3.8"
+  },
+  "private": true
+}
